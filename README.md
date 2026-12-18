@@ -42,7 +42,7 @@ base= — 시작 숫자를 임의로 올리고 싶을 때
 ### 📜 Certifications
 | 취득일 | 자격증 | 발급 기관 |
 |:---:|:---:|:---:|
-| 2026.12.18 (예정)| 정보처리기사 | 한국산업인력공단 |
+| 2026.12.18 | 정보처리기사 | 한국산업인력공단 |
 | 2026.09.11 | SQLD (SQL 개발자) | 한국데이터산업진흥원 |
 | 2025.11.05 | SSAFY SW역량테스트 A형 | SSAFY |
 | 2023.07.21 | Graphic Design & Illustration using Adobe Illustrator | Certiport |
